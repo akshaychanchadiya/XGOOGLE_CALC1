@@ -49,12 +49,27 @@ public class TestCases {
     }
 
     
-    public void testCase01(){
+    public void testCase01() throws InterruptedException{
         System.out.println("Start Test case: testCase01");
         driver.get("https://www.google.com");
         driver.findElement(By.xpath("//textarea[@aria-label='Search']")).sendKeys("calculator",Keys.ENTER);
-        
         Thread.sleep(20000);
+        String url = driver.getCurrentUrl();
+        if(url.contains("calculator"))
+        {
+            System.out.println("Google Calculator loads successfully");
+        }
+        else
+        {
+            System.out.println("Google Calculator does not load successfully");
+        }
+
+        String initialValue = driver.findElement(By.xpath("//span[@jsname='VssY5c']")).getText();
+       if (initialValue.equals("0")) {
+    System.out.println("Initial display is zero");
+} else {
+    System.out.println("Initial display is not zero: " + initialValue);
+}
 
         System.out.println("end Test case: testCase01");
     }
