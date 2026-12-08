@@ -9,7 +9,10 @@ import org.openqa.selenium.logging.LogType;
 import org.openqa.selenium.logging.LoggingPreferences;
 import java.util.logging.Level;
 import io.github.bonigarcia.wdm.WebDriverManager;
-
+import org.openqa.selenium.By;
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebElement;
 
 public class TestCases {
     ChromeDriver driver;
@@ -46,10 +49,14 @@ public class TestCases {
     }
 
     
-    public  void testCase01(){
+    public void testCase01(){
         System.out.println("Start Test case: testCase01");
         driver.get("https://www.google.com");
-        System.out.println("end Test case: testCase02");
+        driver.findElement(By.xpath("//textarea[@aria-label='Search']")).sendKeys("calculator",Keys.ENTER);
+        
+        Thread.sleep(20000);
+
+        System.out.println("end Test case: testCase01");
     }
 
 
