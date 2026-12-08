@@ -1,0 +1,171 @@
+[1796664810.359][INFO]: Starting ChromeDriver 158.0.8127.107 (03768130ff041b65ae5b9ec12e4f1902756ffb44-refs/branch-heads/8127@{#2963}) on port 37743
+[1796664810.359][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1796664810.364][INFO]: ChromeDriver was started successfully on port 37743
+[1796664810.461][INFO]: [4800bbd677939c243fe9db05203c706d] COMMAND InitSession {
+   "capabilities": {
+      "firstMatch": [ {
+         "browserName": "chrome",
+         "goog:chromeOptions": {
+            "args": [  ],
+            "extensions": [  ]
+         },
+         "goog:loggingPrefs": {
+            "browser": "ALL",
+            "driver": "ALL"
+         }
+      } ]
+   }
+}
+[1796664810.461][INFO]: Browser search. Trying... C:\Users\Admin\.cache\selenium\chromedriver\win64\158.0.8127.107\chrome.exe
+[1796664810.462][INFO]: Browser search. Trying... C:\Users\Admin\.cache\selenium\chromedriver\win64\158.0.8127.107\chrome.exe
+[1796664810.462][INFO]: Browser search. Trying... C:\Users\Admin\.cache\selenium\chromedriver\win64\158.0.8127.107\chromium.exe
+[1796664810.464][INFO]: Browser search. Trying... C:\Users\Admin\AppData\Local\Google\Chrome\Application\chrome.exe
+[1796664810.464][INFO]: Browser search. Trying... C:\Program Files\Google\Chrome\Application\chrome.exe
+[1796664810.464][INFO]: Browser search. Found at  C:\Program Files\Google\Chrome\Application\chrome.exe
+[1796664810.466][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1796664810.466][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1796664810.468][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1796664810.468][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1796664810.469][INFO]: Launching chrome: "C:\Program Files\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\Admin\AppData\Local\Temp\scoped_dir15396_831702058" data:,
+[1796664810.840][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1796664810.879][INFO]: [4800bbd677939c243fe9db05203c706d] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "158.0.8127.108",
+      "chrome": {
+         "chromedriverVersion": "158.0.8127.107 (03768130ff041b65ae5b9ec12e4f1902756ffb44-refs/branch-heads/8127@{#2963})",
+         "userDataDir": "C:\\Users\\Admin\\AppData\\Local\\Temp\\scoped_dir15396_831702058"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:61336"
+      },
+      "goog:processID": 9524,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "windows",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "webauthn:extension:cmtgKey": true,
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "~~~": "..."
+   },
+   "sessionId": "4800bbd677939c243fe9db05203c706d"
+}
+[1796664811.001][INFO]: [4800bbd677939c243fe9db05203c706d] COMMAND MaximizeWindow {
+}
+[1796664811.001][INFO]: Waiting for pending navigations...
+[1796664811.003][INFO]: Done waiting for pending navigations. Status: ok
+[1796664811.032][INFO]: Waiting for pending navigations...
+[1796664811.032][INFO]: Done waiting for pending navigations. Status: ok
+[1796664811.032][INFO]: [4800bbd677939c243fe9db05203c706d] RESPONSE MaximizeWindow {
+   "height": 1048,
+   "width": 1936,
+   "x": -8,
+   "y": -8
+}
+[1796664811.036][INFO]: [4800bbd677939c243fe9db05203c706d] COMMAND SetTimeouts {
+   "implicit": 30000
+}
+[1796664811.036][INFO]: [4800bbd677939c243fe9db05203c706d] RESPONSE SetTimeouts
+[1796664811.042][INFO]: [4800bbd677939c243fe9db05203c706d] COMMAND Navigate {
+   "url": "https://www.google.com"
+}
+[1796664811.042][INFO]: Waiting for pending navigations...
+[1796664811.043][INFO]: Done waiting for pending navigations. Status: ok
+[1796664811.538][INFO]: Waiting for pending navigations...
+[1796664812.473][INFO]: Done waiting for pending navigations. Status: ok
+[1796664812.473][INFO]: [4800bbd677939c243fe9db05203c706d] RESPONSE Navigate
+[1796664812.479][INFO]: [4800bbd677939c243fe9db05203c706d] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//textarea[@aria-label='Search']"
+}
+[1796664812.479][INFO]: Waiting for pending navigations...
+[1796664812.480][INFO]: Done waiting for pending navigations. Status: ok
+[1796664812.488][INFO]: Waiting for pending navigations...
+[1796664812.489][INFO]: Done waiting for pending navigations. Status: ok
+[1796664812.489][INFO]: [4800bbd677939c243fe9db05203c706d] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.EFA826836C591439B68527BD5B004218.d.F1246807A6F0F067961D3DA9841500FE.e.2"
+}
+[1796664812.503][INFO]: [4800bbd677939c243fe9db05203c706d] COMMAND TypeElement {
+   "id": "f.EFA826836C591439B68527BD5B004218.d.F1246807A6F0F067961D3DA9841500FE.e.2",
+   "text": "calculator",
+   "value": [ "c", "a", "l", "c", "u", "l", "a", "t", "o", "r", "" ]
+}
+[1796664812.503][INFO]: Waiting for pending navigations...
+[1796664812.505][INFO]: Done waiting for pending navigations. Status: ok
+[1796664812.580][INFO]: Waiting for pending navigations...
+[1796664812.581][INFO]: Done waiting for pending navigations. Status: ok
+[1796664812.581][INFO]: [4800bbd677939c243fe9db05203c706d] RESPONSE TypeElement
