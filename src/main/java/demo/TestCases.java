@@ -109,11 +109,34 @@ public class TestCases {
 
     }
 
+
     public void testCase03() throws InterruptedException{
         System.out.println("Start Test case: testCase03");
         driver.get("https://www.google.com");
         driver.findElement(By.xpath("//textarea[@aria-label='Search']")).sendKeys("calculator",Keys.ENTER);
         Thread.sleep(20000);
+
+        driver.findElement(By.xpath("//div[@jsname='N10B9']")).click(); // Click on 1
+        driver.findElement(By.xpath("//div[@jsname='bkEvMb']")).click(); // Click on 0
+        driver.findElement(By.xpath("//div[@jsname='YovRWb']")).click(); // Click on *
+        driver.findElement(By.xpath("//div[@jsname='KN1kY']")).click(); // Click on 3
+        driver.findElement(By.xpath("//div[@jsname='Pt8tGc']")).click(); // Click on =
+
+        String mulResult = driver.findElement(By.xpath("//span[@jsname='VssY5c']")).getText();
+        if(mulResult.equals("30")) {
+            System.out.println("Multiplication result is correct: " + mulResult);
+        } else {
+            System.out.println("Multiplication result is incorrect: " + mulResult);
+        }
+
+        driver.findElement(By.xpath("//div[@jsname='SLn8gc']")).click();
+        String clrValue = driver.findElement(By.xpath("//span[@jsname='VssY5c']")).getText();
+         if (clrValue.equals("0")) {
+            System.out.println("Display is clear");
+        } else {
+            System.out.println("Display is not clear and displayed value is: " + clrValue);
+        }
+
 
         System.out.println("end Test case: testCase03");
     }
@@ -123,27 +146,6 @@ public class TestCases {
         driver.get("https://www.google.com");
         driver.findElement(By.xpath("//textarea[@aria-label='Search']")).sendKeys("calculator",Keys.ENTER);
         Thread.sleep(20000);
-
-        driver.findElement(By.xpath("//div[@jsname='N10B9']")).click(); // Click on 1
-        driver.findElement(By.xpath("//div[@jsname='bkEvMb']")).click(); // Click on 0
-        driver.findElement(By.xpath("//div[@jsname='YovRWb']")).click(); // Click on *
-        driver.findElement(By.xpath("//div[@jsname='KN1kY']")).click(); // Click on 3
-
-        String subResult = driver.findElement(By.xpath("//span[@jsname='VssY5c']")).getText();
-        if(subResult.equals("30")) {
-            System.out.println("Subtraction result is correct: " + subResult);
-        } else {
-            System.out.println("Subtraction result is incorrect: " + subResult);
-        }
-
-        driver.findElement(By.xpath("//div[@jsname='SLn8gc']")).click();
-        String clrValue = driver.findElement(By.xpath("//span[@jsname='VssY5c']")).getText();
-         if (clrValue.equals("0")) {
-            System.out.println("Display is clear");
-        } else {
-            System.out.println("Initial display is not zero: " + clrValue);
-        }
-
 
         System.out.println("end Test case: testCase04");
     }
