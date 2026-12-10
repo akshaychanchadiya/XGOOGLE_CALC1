@@ -147,6 +147,21 @@ public class TestCases {
         driver.findElement(By.xpath("//textarea[@aria-label='Search']")).sendKeys("calculator",Keys.ENTER);
         Thread.sleep(20000);
 
+        driver.findElement(By.xpath("//div[@jsname='lVjWed']")).click(); // Click on 2
+        driver.findElement(By.xpath("//div[@jsname='bkEvMb']")).click(); // Click on 0
+        driver.findElement(By.xpath("//div[@jsname='WxTTNd']")).click(); // Click on /
+        driver.findElement(By.xpath("//div[@jsname='xAP7E']")).click(); // Click on 4
+        driver.findElement(By.xpath("//div[@jsname='Pt8tGc']")).click(); // Click on =
+
+        String divResult = driver.findElement(By.xpath("//span[@jsname='VssY5c']")).getText();
+        if(divResult.equals("5")) {
+            System.out.println("Division  result is correct: " + divResult);
+        } else {
+            System.out.println("Division  result is incorrect: " + divResult);
+        }
+
+
+
         System.out.println("end Test case: testCase04");
     }
 
